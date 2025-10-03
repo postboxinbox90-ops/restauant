@@ -1,0 +1,152 @@
+body{
+    margin: 0;
+    padding: 0;
+    background: url(https://static.vecteezy.com/system/resources/previews/001/948/406/non_2x/wood-table-top-for-display-with-blurred-restaurant-background-free-photo.jpg);
+    color: white;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 100px 90px 50px;
+    height: 90px;
+    align-items: center;
+}
+.links{
+    display: flex;
+    list-style: none;
+    gap: 50px;
+}
+.nav1{
+    display: flex;
+    align-items: center;
+    gap: 280px;
+}
+.logo{
+    color:rgb(230, 228, 224);
+    font-size: 50px;
+    font-weight: 600
+}
+.links li{
+    font-size: 19px;
+    color:rgb(231, 227, 221);
+}
+.links li a{
+    text-decoration: white;
+    color: white;
+}
+.links li a:hover{
+    color: rgb(23, 144, 189);
+}
+
+.icons{
+    display: flex;
+    gap: 35px;
+    color: rgb(226, 221, 221);
+}
+.icons i{
+    font-size: 25px;
+}
+.hero {
+    display: flex;
+     color: black;
+}
+.left {
+    display: flex;
+    flex-direction: column;
+    padding-left: 290px;
+    align-items: start;
+}
+.left1{
+    font-size: 30px;
+    font-style: italic;
+}
+.left2{
+    font-size: 85px;
+    font-weight: 600;
+   
+
+}
+.left3{
+    font-size: 30px;
+    font-style: italic;
+    color: rgb(228, 216, 222);
+}
+.left4{
+    border: 2px solid white;
+    color: white;
+    border-radius: 30px;
+}
+.menuhead{
+   
+    font-size: 3rem;
+    padding-left: 40px;
+}
+
+.menu-items{
+   
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 20px;
+    max-width: 1100px;
+    margin: auto;
+   
+}
+
+.menu-item img{
+    width: 70%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    
+    
+}
+.abouthead{
+    font-size: 3rem;
+    padding-left: 40px;
+
+}
+#about{
+    margin: 30px;
+}
+h2{
+    font-size: 3rem;
+    padding-left: 760px;
+
+} 
+.form{ 
+    color: black;
+    justify-content: space-around;
+    max-width: 250 ;
+    margin: auto;
+    text-align: center;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    
+    box-shadow: 0 2px 8px black;
+}
+#contact{
+    justify-content: space-around;
+    font-size: 1.2rem;
+    margin: auto;
+
+    padding-left: 760px;
+}
+#contact a{
+    text-decoration: white;
+    color: white;
+}
+.feedback{
+   color: rgb(242, 245, 246);
+    max-width: 250 ;
+    margin: auto;
+    text-align: center;
+    
+    padding: 40px;
+    border-radius: 12px;
+    
+    box-shadow: 0 2px 8px rgb(161, 39, 39);
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Website with Feedback</title>
+  <style>
+    body { font-family: Arial; max-width: 600px; margin: 20px auto; }
+    textarea { width: 100%; }
+    input, textarea { padding: 10px; margin-bottom: 10px; width: 100%; }
+    button { padding: 10px 20px; cursor: pointer; }
+    #status { margin-top: 10px; font-weight: bold; }
+    a{ font-size: 2rem; color: blue; }
+    a:hover { background: #2980b9;}
+  </style>
+</head>
+<body>
+
+  <!-- Website Content -->
+  <h1>Welcome to My Website</h1>
+  <p>
+    Here is some content that users can read. This can be a blog post,
+    product description, video, or anything else you want.
+  </p>
+
+  <p>
+    After reading, we’d love your feedback!
+  </p>
+   
+
+  <!-- Feedback Form -->
+  <h2>Send Your Feedback</h2>
+  <form id="feedback-form">
+    <!-- Hidden Fields for FormSubmit -->
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_template" value="box">
+    <input type="hidden" name="_subject" value="New Feedback from Website">
+
+    <!-- Feedback Inputs -->
+    <label for="name">Your Name:</label><br>
+    <input type="text" name="name" id="name" required><br>
+
+    <label for="message">Your Feedback:</label><br>
+    <textarea name="message" id="message" rows="5" required></textarea><br>
+
+    <button type="submit">Send Feedback</button>
+  </form><br><br><BR><BR><BR>
+  <a href="restaurant.html">⬅ Back</a>
+
+  <p id="status"></p>
+
+  <script>
+    document.getElementById("feedback-form").addEventListener("submit", function(e) {
+      e.preventDefault(); // prevent page reload
+
+      fetch("https://formsubmit.co/ajax/postboxinbox90@gmail.com", {
+        method: "POST",
+        body: new FormData(this)
+      })
+      .then(response => response.json())
+      .then(data => {
+        document.getElementById("status").innerText = "✅ Thank you! Your feedback was sent.";
+        this.reset(); // clear form for new feedback
+      })
+      .catch(error => {
+        document.getElementById("status").innerText = "❌ Something went wrong. Try again.";
+        console.error(error);
+      });
+    });
+  </script>
+
+</body>
+</html>
